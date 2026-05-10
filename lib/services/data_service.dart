@@ -120,7 +120,7 @@ class DataService {
       ..._selectByDifficultyAndRegion(all, Difficulty.hard, 4),
     ];
 
-    return quiz..shuffle();
+    return quiz;
   }
 
   /// Alias utilisé dans HomeScreen
@@ -148,7 +148,7 @@ class DataService {
       quiz.addAll(byDiff.take(entry.value));
     }
 
-    return quiz..shuffle();
+    return quiz;
   }
 
   // ── MODE SPÉCIALISTE ─────────────────────────────────────────────────────
@@ -167,6 +167,6 @@ class DataService {
       ..._selectByDifficultyAndRegion(pool, Difficulty.hard, 4),
     ];
 
-    return quiz..shuffle();
+    return quiz;
   }
 }

@@ -30,7 +30,7 @@ class QuizScreen extends StatefulWidget {
 
 class _QuizScreenState extends State<QuizScreen>
     with SingleTickerProviderStateMixin {
-  late List<Question> _shuffled;
+  late List<Question> _questions;
   int _currentIndex = 0;
   int _score = 0;
   int _correctCount = 0;
@@ -47,7 +47,7 @@ class _QuizScreenState extends State<QuizScreen>
   @override
   void initState() {
     super.initState();
-    _shuffled = [...widget.questions]..shuffle();
+    _questions = [...widget.questions];
 
     _shakeController = AnimationController(
       vsync: this,
@@ -63,8 +63,8 @@ class _QuizScreenState extends State<QuizScreen>
     super.dispose();
   }
 
-  Question get _current => _shuffled[_currentIndex];
-  int get _total => _shuffled.length;
+  Question get _current => _questions[_currentIndex];
+  int get _total => _questions.length;
 
   void _onAnswer(int index) {
     if (_answered) return;
