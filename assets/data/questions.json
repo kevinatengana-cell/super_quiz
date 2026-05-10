@@ -1,0 +1,1275 @@
+{
+  "countries": [
+    {
+      "id": "cameroun",
+      "region": "afrique",
+      "domains": [
+        {
+          "name": "Histoire",
+          "facts": [
+            {
+              "statement": "Le Cameroun a obtenu son indépendance le 1er janvier 1960.",
+              "questions": [
+                {
+                  "id": "cm_hist_001",
+                  "question": "En quelle année le Cameroun a-t-il obtenu son indépendance ?",
+                  "choices": ["1955", "1958", "1960", "1963"],
+                  "correctIndex": 2,
+                  "explanation": "Le Cameroun français est devenu indépendant le 1er janvier 1960.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "cm_hist_002",
+                  "question": "Qui fut le premier président du Cameroun ?",
+                  "choices": ["Paul Biya", "Ahmadou Ahidjo", "John Foncha", "Charles Assalé"],
+                  "correctIndex": 1,
+                  "explanation": "Ahmadou Ahidjo a dirigé le Cameroun de 1960 à 1982.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "cm_hist_003",
+                  "question": "Quelle est la capitale politique du Cameroun ?",
+                  "choices": ["Douala", "Bafoussam", "Yaoundé", "Garoua"],
+                  "correctIndex": 2,
+                  "explanation": "Yaoundé est la capitale politique. Douala est la capitale économique.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "cm_hist_004",
+                  "question": "Combien de régions compte le Cameroun ?",
+                  "choices": ["8", "10", "12", "14"],
+                  "correctIndex": 1,
+                  "explanation": "Le Cameroun est divisé en 10 régions depuis la réforme de 1983.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "cm_hist_005",
+                  "question": "Quel pays colonisait la partie orientale du Cameroun avant 1960 ?",
+                  "choices": ["Belgique", "Portugal", "France", "Espagne"],
+                  "correctIndex": 2,
+                  "explanation": "La France administrait le Cameroun oriental sous mandat de la SDN.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "cm_hist_006",
+                  "question": "En quelle année Paul Biya est-il devenu président du Cameroun ?",
+                  "choices": ["1980", "1982", "1984", "1986"],
+                  "correctIndex": 1,
+                  "explanation": "Paul Biya a succédé à Ahmadou Ahidjo le 6 novembre 1982.",
+                  "difficulty": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Géographie",
+          "facts": [
+            {
+              "statement": "Le Mont Cameroun est le point culminant du pays et un volcan actif.",
+              "questions": [
+                {
+                  "id": "cm_geo_001",
+                  "question": "Quelle est la plus haute montagne du Cameroun ?",
+                  "choices": ["Mont Oku", "Mont Bamboutos", "Mont Cameroun", "Mont Mandara"],
+                  "correctIndex": 2,
+                  "explanation": "Le Mont Cameroun culmine à 4 095 m. C'est aussi un volcan encore actif.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "cm_geo_002",
+                  "question": "Quelle est la capitale économique du Cameroun ?",
+                  "choices": ["Yaoundé", "Garoua", "Douala", "Bafoussam"],
+                  "correctIndex": 2,
+                  "explanation": "Douala est le principal port et la plus grande ville, centre économique du pays.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "cm_geo_003",
+                  "question": "Le Cameroun partage sa frontière avec combien de pays ?",
+                  "choices": ["4", "5", "6", "7"],
+                  "correctIndex": 2,
+                  "explanation": "Le Cameroun est frontalier du Nigeria, Tchad, RCA, Congo, Gabon et Guinée Équatoriale : 6 pays.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "cm_geo_004",
+                  "question": "Quel est le plus long fleuve du Cameroun ?",
+                  "choices": ["Wouri", "Bénoué", "Nyong", "Sanaga"],
+                  "correctIndex": 3,
+                  "explanation": "La Sanaga mesure environ 920 km, ce qui en fait le plus long fleuve camerounais.",
+                  "difficulty": 3
+                },
+                {
+                  "id": "cm_geo_005",
+                  "question": "Dans quelle région administrative se trouve Bafoussam ?",
+                  "choices": ["Centre", "Littoral", "Ouest", "Nord-Ouest"],
+                  "correctIndex": 2,
+                  "explanation": "Bafoussam est le chef-lieu de la région de l'Ouest, cœur du pays bamiléké.",
+                  "difficulty": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sport",
+          "facts": [
+            {
+              "statement": "L'équipe du Cameroun est surnommée les Lions Indomptables et a remporté 5 CAN.",
+              "questions": [
+                {
+                  "id": "cm_sport_001",
+                  "question": "Quel est le surnom de l'équipe nationale de football du Cameroun ?",
+                  "choices": ["Les Éléphants", "Les Lions de la Téranga", "Les Lions Indomptables", "Les Fennecs"],
+                  "correctIndex": 2,
+                  "explanation": "Les Lions Indomptables est le surnom de la sélection camerounaise, l'une des plus titrées d'Afrique.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "cm_sport_002",
+                  "question": "En quelle année le Cameroun a-t-il participé à sa première Coupe du Monde FIFA ?",
+                  "choices": ["1978", "1980", "1982", "1986"],
+                  "correctIndex": 2,
+                  "explanation": "Le Cameroun a fait sa première apparition en Coupe du Monde en 1982, en Espagne.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "cm_sport_003",
+                  "question": "Combien de Coupes d'Afrique des Nations le Cameroun a-t-il remportées ?",
+                  "choices": ["3", "4", "5", "6"],
+                  "correctIndex": 2,
+                  "explanation": "Le Cameroun a remporté la CAN en 1984, 1988, 2000, 2002 et 2017, soit 5 titres.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "cm_sport_004",
+                  "question": "Quel joueur camerounais, triple vainqueur de la Ligue des Champions, est une légende mondiale ?",
+                  "choices": ["Rigobert Song", "Marc-Vivien Foé", "Patrick Mboma", "Samuel Eto'o"],
+                  "correctIndex": 3,
+                  "explanation": "Samuel Eto'o a remporté la Ligue des Champions avec le Barça (2006, 2009) et l'Inter Milan (2010).",
+                  "difficulty": 1
+                },
+                {
+                  "id": "cm_sport_005",
+                  "question": "Lors de quelle Coupe du Monde Roger Milla a-t-il marqué et dansé au poteau de corner ?",
+                  "choices": ["1986", "1990", "1994", "1998"],
+                  "correctIndex": 1,
+                  "explanation": "En 1990 en Italie, Roger Milla est devenu une icône mondiale en marquant 4 buts et célébrant avec sa danse.",
+                  "difficulty": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Culture",
+          "facts": [
+            {
+              "statement": "Le Cameroun est bilingue (français/anglais) et compte plus de 250 langues locales.",
+              "questions": [
+                {
+                  "id": "cm_cult_001",
+                  "question": "Quelles sont les deux langues officielles du Cameroun ?",
+                  "choices": ["Français et Espagnol", "Français et Anglais", "Français et Arabe", "Anglais et Portugais"],
+                  "correctIndex": 1,
+                  "explanation": "Le Cameroun est l'un des rares pays africains officiellement bilingues français-anglais.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "cm_cult_002",
+                  "question": "Quel plat camerounais est préparé à base de feuilles de ndolé (plante amère) ?",
+                  "choices": ["Thiéboudienne", "Ndolé", "Mafé", "Egusi soup"],
+                  "correctIndex": 1,
+                  "explanation": "Le Ndolé est le plat national camerounais, préparé avec des feuilles amères, des crevettes et de la viande.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "cm_cult_003",
+                  "question": "Pourquoi le Cameroun est-il surnommé 'l'Afrique en miniature' ?",
+                  "choices": ["Sa petite superficie", "Sa diversité géographique et culturelle unique", "Sa position centrale sur le continent", "Son histoire coloniale complexe"],
+                  "correctIndex": 1,
+                  "explanation": "Du désert au nord à la forêt équatoriale au sud, en passant par savane et montagnes, le Cameroun offre toute la diversité africaine.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "cm_cult_004",
+                  "question": "Environ combien de langues locales sont parlées au Cameroun ?",
+                  "choices": ["Moins de 50", "Entre 50 et 100", "Entre 100 et 200", "Plus de 250"],
+                  "correctIndex": 3,
+                  "explanation": "Le Cameroun compte plus de 250 langues et dialectes locaux, ce qui en fait l'un des pays les plus linguistiquement diversifiés d'Afrique.",
+                  "difficulty": 3
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "senegal",
+      "region": "afrique",
+      "domains": [
+        {
+          "name": "Géographie",
+          "facts": [
+            {
+              "statement": "Dakar est la capitale du Sénégal.",
+              "questions": [
+                {
+                  "id": "sn_geo_001",
+                  "question": "Quelle est la capitale du Sénégal ?",
+                  "choices": ["Saint-Louis", "Thiès", "Dakar", "Ziguinchor"],
+                  "correctIndex": 2,
+                  "explanation": "Dakar est la capitale et la plus grande ville du Sénégal.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "sn_geo_002",
+                  "question": "Quel fleuve traverse le nord du Sénégal en formant sa frontière ?",
+                  "choices": ["Niger", "Casamance", "Sénégal", "Gambie"],
+                  "correctIndex": 2,
+                  "explanation": "Le fleuve Sénégal marque la frontière avec la Mauritanie.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "sn_geo_003",
+                  "question": "Quel pays est presque totalement enclavé dans le Sénégal ?",
+                  "choices": ["Guinée-Bissau", "Cap-Vert", "Gambie", "Mali"],
+                  "correctIndex": 2,
+                  "explanation": "La Gambie est presque entièrement entourée par le Sénégal, sauf son ouverture sur l'Atlantique.",
+                  "difficulty": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Histoire",
+          "facts": [
+            {
+              "statement": "Léopold Sédar Senghor fut le premier président du Sénégal indépendant.",
+              "questions": [
+                {
+                  "id": "sn_hist_001",
+                  "question": "Qui fut le premier président du Sénégal ?",
+                  "choices": ["Abdou Diouf", "Abdoulaye Wade", "Léopold Sédar Senghor", "Macky Sall"],
+                  "correctIndex": 2,
+                  "explanation": "Léopold Sédar Senghor a présidé le Sénégal de 1960 à 1980. Il était aussi un grand poète et intellectuel.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "sn_hist_002",
+                  "question": "En quelle année le Sénégal a-t-il obtenu son indépendance de la France ?",
+                  "choices": ["1958", "1959", "1960", "1962"],
+                  "correctIndex": 2,
+                  "explanation": "Le Sénégal est devenu indépendant le 20 août 1960, après une brève fédération avec le Soudan français.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "sn_hist_003",
+                  "question": "Quelle île historique du Sénégal était une plaque tournante de la traite négrière ?",
+                  "choices": ["Île de Gorée", "Île de Carabane", "Île aux Oiseaux", "Île de Ndiago"],
+                  "correctIndex": 0,
+                  "explanation": "L'île de Gorée, classée au patrimoine mondial de l'UNESCO, était un point de départ majeur pour la traite transatlantique.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "sn_hist_004",
+                  "question": "Quel intellectuel sénégalais a développé le concept philosophique de la 'Négritude' ?",
+                  "choices": ["Cheikh Anta Diop", "Léopold Sédar Senghor", "Birago Diop", "Ousmane Sembène"],
+                  "correctIndex": 1,
+                  "explanation": "Senghor, avec Aimé Césaire, a théorisé la Négritude, un mouvement affirmant les valeurs culturelles africaines.",
+                  "difficulty": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sport",
+          "facts": [
+            {
+              "statement": "Le Sénégal a remporté sa première CAN en 2022.",
+              "questions": [
+                {
+                  "id": "sn_sport_001",
+                  "question": "En quelle année le Sénégal a-t-il remporté sa première Coupe d'Afrique des Nations ?",
+                  "choices": ["2019", "2021", "2022", "2023"],
+                  "correctIndex": 2,
+                  "explanation": "Le Sénégal a remporté la CAN 2022 (jouée en janvier 2022 au Cameroun) en battant l'Égypte en finale.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "sn_sport_002",
+                  "question": "Quel joueur sénégalais a remporté plusieurs fois le titre de meilleur joueur africain ?",
+                  "choices": ["El Hadji Diouf", "Papa Bouba Diop", "Sadio Mané", "Kalidou Koulibaly"],
+                  "correctIndex": 2,
+                  "explanation": "Sadio Mané, attaquant de Liverpool puis Bayern Munich, a été sacré meilleur joueur africain en 2019 et 2022.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "sn_sport_003",
+                  "question": "Lors de quelle Coupe du Monde le Sénégal a-t-il atteint les quarts de finale pour la première fois ?",
+                  "choices": ["1998", "2002", "2006", "2010"],
+                  "correctIndex": 1,
+                  "explanation": "En 2002, en Corée/Japon, le Sénégal a réalisé un exploit historique en atteignant les quarts de finale dès sa première participation.",
+                  "difficulty": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Culture",
+          "facts": [
+            {
+              "statement": "La Téranga est le concept sénégalais d'hospitalité légendaire.",
+              "questions": [
+                {
+                  "id": "sn_cult_001",
+                  "question": "Comment s'appelle le concept d'hospitalité sénégalaise connu dans le monde entier ?",
+                  "choices": ["Ubuntu", "Téranga", "Harambee", "Ujamaa"],
+                  "correctIndex": 1,
+                  "explanation": "La Téranga (hospitalité en wolof) est une valeur fondamentale de la culture sénégalaise, symbole d'accueil et de générosité.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "sn_cult_002",
+                  "question": "Quel genre musical, popularisé par Youssou N'Dour, est originaire du Sénégal ?",
+                  "choices": ["Afrobeats", "Mbalax", "Ndombolo", "Coupe-décalé"],
+                  "correctIndex": 1,
+                  "explanation": "Le Mbalax est un genre musical sénégalais né dans les années 1970, mêlant percussions traditionnelles sabar et influences modernes.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "sn_cult_003",
+                  "question": "Quel plat est considéré comme le plat national du Sénégal ?",
+                  "choices": ["Thiéboudienne", "Mafé", "Yassa", "Domoda"],
+                  "correctIndex": 0,
+                  "explanation": "Le Thiéboudienne (riz au poisson) est le plat national sénégalais, inscrit au patrimoine culturel immatériel de l'UNESCO en 2021.",
+                  "difficulty": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cote_ivoire",
+      "region": "afrique",
+      "domains": [
+        {
+          "name": "Histoire",
+          "facts": [
+            {
+              "statement": "La Côte d'Ivoire a obtenu son indépendance en 1960 sous Félix Houphouët-Boigny.",
+              "questions": [
+                {
+                  "id": "ci_hist_001",
+                  "question": "Quelle est la capitale politique de la Côte d'Ivoire ?",
+                  "choices": ["Abidjan", "Bouaké", "Yamoussoukro", "San-Pédro"],
+                  "correctIndex": 2,
+                  "explanation": "Yamoussoukro est la capitale officielle depuis 1983, bien qu'Abidjan reste le centre économique et administratif de facto.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "ci_hist_002",
+                  "question": "Qui fut le premier président de la Côte d'Ivoire ?",
+                  "choices": ["Alassane Ouattara", "Laurent Gbagbo", "Henri Konan Bédié", "Félix Houphouët-Boigny"],
+                  "correctIndex": 3,
+                  "explanation": "Félix Houphouët-Boigny a dirigé la Côte d'Ivoire de 1960 à sa mort en 1993. Il a surnommé le pays 'miracle ivoirien'.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "ci_hist_003",
+                  "question": "En quelle année la Côte d'Ivoire a-t-elle obtenu son indépendance ?",
+                  "choices": ["1958", "1960", "1962", "1965"],
+                  "correctIndex": 1,
+                  "explanation": "La Côte d'Ivoire est devenue indépendante de la France le 7 août 1960.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "ci_hist_004",
+                  "question": "Quelle est la plus grande ville de Côte d'Ivoire ?",
+                  "choices": ["Yamoussoukro", "Bouaké", "Abidjan", "Man"],
+                  "correctIndex": 2,
+                  "explanation": "Abidjan est la plus grande ville et le vrai centre économique, avec plus de 5 millions d'habitants.",
+                  "difficulty": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Géographie",
+          "facts": [
+            {
+              "statement": "La Côte d'Ivoire est le premier producteur mondial de cacao.",
+              "questions": [
+                {
+                  "id": "ci_geo_001",
+                  "question": "Quel est le principal produit d'exportation de la Côte d'Ivoire ?",
+                  "choices": ["Or", "Pétrole", "Cacao", "Café"],
+                  "correctIndex": 2,
+                  "explanation": "La Côte d'Ivoire est le premier producteur mondial de cacao, représentant environ 40% de la production mondiale.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "ci_geo_002",
+                  "question": "La Côte d'Ivoire partage sa frontière nord avec quel pays ?",
+                  "choices": ["Ghana", "Liberia", "Burkina Faso", "Guinée"],
+                  "correctIndex": 2,
+                  "explanation": "Le Burkina Faso borde la Côte d'Ivoire au nord. Elle est aussi frontalière du Mali, Guinée, Liberia et Ghana.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "ci_geo_003",
+                  "question": "Quel monument religieux à Yamoussoukro est inspiré de la basilique Saint-Pierre de Rome ?",
+                  "choices": ["La cathédrale Saint-Paul", "La mosquée du Plateau", "La basilique Notre-Dame de la Paix", "Le temple d'Houphouët-Boigny"],
+                  "correctIndex": 2,
+                  "explanation": "La basilique Notre-Dame de la Paix de Yamoussoukro, la plus grande église du monde, est une réplique agrandie de la basilique Saint-Pierre.",
+                  "difficulty": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sport",
+          "facts": [
+            {
+              "statement": "La Côte d'Ivoire, les Éléphants, a remporté la CAN en 1992, 2015 et 2023.",
+              "questions": [
+                {
+                  "id": "ci_sport_001",
+                  "question": "Quel est le surnom de l'équipe nationale de football de Côte d'Ivoire ?",
+                  "choices": ["Les Lions", "Les Éléphants", "Les Crocodiles", "Les Aigles"],
+                  "correctIndex": 1,
+                  "explanation": "Les Éléphants de Côte d'Ivoire ont remporté la CAN en 1992, 2015 et 2023.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "ci_sport_002",
+                  "question": "Quel attaquant ivoirien, légende de Chelsea, est le meilleur buteur de l'histoire de son club ?",
+                  "choices": ["Yaya Touré", "Didier Drogba", "Salomon Kalou", "Wilfried Bony"],
+                  "correctIndex": 1,
+                  "explanation": "Didier Drogba a inscrit 164 buts avec Chelsea et reste l'une des plus grandes légendes du football africain.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "ci_sport_003",
+                  "question": "Quel milieu ivoirien a remporté la Ligue des Champions et la Premier League avec Manchester City ?",
+                  "choices": ["Didier Zokora", "Cheick Tioté", "Yaya Touré", "Gnégnéri Touré"],
+                  "correctIndex": 2,
+                  "explanation": "Yaya Touré a été l'un des meilleurs milieux de terrain du monde pendant ses années à Manchester City (2010-2018).",
+                  "difficulty": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Culture",
+          "facts": [
+            {
+              "statement": "Le Coupe-décalé est un genre musical né en Côte d'Ivoire.",
+              "questions": [
+                {
+                  "id": "ci_cult_001",
+                  "question": "Quel style musical populaire dans toute l'Afrique est originaire de Côte d'Ivoire ?",
+                  "choices": ["Mbalax", "Afrobeats", "Coupe-décalé", "Ndombolo"],
+                  "correctIndex": 2,
+                  "explanation": "Le Coupe-décalé est né à Paris parmi la diaspora ivoirienne dans les années 2000 et est devenu un phénomène continental.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "ci_cult_002",
+                  "question": "De quelle couleur n'est PAS le drapeau de la Côte d'Ivoire ?",
+                  "choices": ["Orange", "Blanc", "Rouge", "Vert"],
+                  "correctIndex": 2,
+                  "explanation": "Le drapeau ivoirien est composé d'orange, blanc et vert (dans cet ordre). Il ressemble au drapeau irlandais mais inversé.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "ci_cult_003",
+                  "question": "Quel écrivain ivoirien a écrit le roman 'Allah n'est pas obligé', prix Renaudot 2000 ?",
+                  "choices": ["Bernard Dadié", "Ahmadou Kourouma", "Véronique Tadjo", "Jean-Marie Adiaffi"],
+                  "correctIndex": 1,
+                  "explanation": "Ahmadou Kourouma est l'une des plus grandes voix de la littérature africaine francophone.",
+                  "difficulty": 3
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afrique_generale",
+      "region": "afrique",
+      "domains": [
+        {
+          "name": "Histoire",
+          "facts": [
+            {
+              "statement": "Nelson Mandela fut le premier président noir d'Afrique du Sud post-apartheid.",
+              "questions": [
+                {
+                  "id": "af_hist_001",
+                  "question": "Que représente Nelson Mandela pour l'Afrique du Sud ?",
+                  "choices": ["Premier général blanc de l'armée", "Premier président noir de l'ère post-apartheid", "Fondateur de l'ANC en exil", "Premier Premier ministre noir"],
+                  "correctIndex": 1,
+                  "explanation": "Nelson Mandela a été élu président en 1994 après 27 ans de prison. Il est le symbole de la réconciliation nationale.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "af_hist_002",
+                  "question": "En quelle année l'apartheid a-t-il officiellement pris fin en Afrique du Sud ?",
+                  "choices": ["1990", "1992", "1994", "1996"],
+                  "correctIndex": 2,
+                  "explanation": "Les premières élections multiraciales en Afrique du Sud ont eu lieu en avril 1994, mettant fin officiellement à l'apartheid.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_hist_003",
+                  "question": "Quel grand empire africain médiéval était célèbre pour ses richesses en or et son roi Mansa Moussa ?",
+                  "choices": ["Empire du Congo", "Empire du Mali", "Empire Songhaï", "Empire du Bénin"],
+                  "correctIndex": 1,
+                  "explanation": "L'Empire du Mali (XIIIe-XVe siècle) était l'un des plus riches au monde. Mansa Moussa est considéré comme l'homme le plus riche de l'histoire.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_hist_004",
+                  "question": "Qui était Patrice Lumumba ?",
+                  "choices": ["Premier président du Zaïre", "Premier Premier ministre du Congo indépendant", "Fondateur de l'Union Africaine", "Leader de la révolution burkinabè"],
+                  "correctIndex": 1,
+                  "explanation": "Patrice Lumumba fut le premier Premier ministre du Congo (1960). Il fut assassiné en 1961 dans un contexte de guerre froide.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_hist_005",
+                  "question": "Quel pays africain n'a jamais été colonisé par une puissance européenne ?",
+                  "choices": ["Ghana", "Kenya", "Éthiopie", "Tanzanie"],
+                  "correctIndex": 2,
+                  "explanation": "L'Éthiopie est le seul pays africain à n'avoir jamais été colonisé (sauf une brève occupation italienne de 1936 à 1941).",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_hist_006",
+                  "question": "Quel leader révolutionnaire burkinabè a été assassiné en 1987 ?",
+                  "choices": ["Kwame Nkrumah", "Thomas Sankara", "Sékou Touré", "Julius Nyerere"],
+                  "correctIndex": 1,
+                  "explanation": "Thomas Sankara, surnommé 'le Che africain', a dirigé le Burkina Faso de 1983 à 1987 avec une politique révolutionnaire anti-impérialiste.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_hist_007",
+                  "question": "En quelle année a eu lieu le génocide au Rwanda qui a fait environ 800 000 victimes ?",
+                  "choices": ["1990", "1992", "1994", "1996"],
+                  "correctIndex": 2,
+                  "explanation": "Le génocide rwandais s'est déroulé entre avril et juillet 1994. C'est l'une des plus grandes tragédies de l'histoire contemporaine.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_hist_008",
+                  "question": "Quel pays africain a été le premier à obtenir son indépendance des colonisateurs européens en 1847 ?",
+                  "choices": ["Ghana", "Liberia", "Sierra Leone", "Sénégal"],
+                  "correctIndex": 1,
+                  "explanation": "Le Liberia, fondé par des esclaves afro-américains libérés, a déclaré son indépendance en 1847.",
+                  "difficulty": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Géographie",
+          "facts": [
+            {
+              "statement": "L'Algérie est le plus grand pays d'Afrique depuis la division du Soudan.",
+              "questions": [
+                {
+                  "id": "af_geo_001",
+                  "question": "Quel est le plus grand pays d'Afrique en superficie ?",
+                  "choices": ["Nigeria", "République Démocratique du Congo", "Soudan", "Algérie"],
+                  "correctIndex": 3,
+                  "explanation": "L'Algérie est le plus grand pays d'Afrique avec 2,38 millions de km². Elle a pris cette place après la séparation du Soudan du Sud en 2011.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "af_geo_002",
+                  "question": "Quelle est la plus grande ville d'Afrique par population ?",
+                  "choices": ["Le Caire", "Lagos", "Kinshasa", "Johannesburg"],
+                  "correctIndex": 1,
+                  "explanation": "Lagos, au Nigeria, est la plus grande ville d'Afrique avec plus de 15 millions d'habitants dans sa zone urbaine.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_geo_003",
+                  "question": "Quel est le point culminant du continent africain ?",
+                  "choices": ["Mont Kenya", "Mont Kilimanjaro", "Mont Cameroun", "Ras Dashen"],
+                  "correctIndex": 1,
+                  "explanation": "Le Kilimanjaro (Tanzanie) culmine à 5 895 m, c'est le toit de l'Afrique.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "af_geo_004",
+                  "question": "Quel est le plus grand lac d'Afrique ?",
+                  "choices": ["Lac Tanganyika", "Lac Malawi", "Lac Victoria", "Lac Tchad"],
+                  "correctIndex": 2,
+                  "explanation": "Le Lac Victoria (68 000 km²) est partagé entre Uganda, Kenya et Tanzanie. C'est aussi le 2e plus grand lac d'eau douce au monde.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_geo_005",
+                  "question": "Quel détroit sépare l'Afrique de l'Europe ?",
+                  "choices": ["Détroit de Gibraltar", "Détroit de Messine", "Détroit de Bab-el-Mandeb", "Canal de Suez"],
+                  "correctIndex": 0,
+                  "explanation": "Le détroit de Gibraltar, large de seulement 14 km en son point le plus étroit, sépare l'Espagne du Maroc.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "af_geo_006",
+                  "question": "Quel est le deuxième plus long fleuve d'Afrique après le Nil ?",
+                  "choices": ["Niger", "Zambèze", "Congo", "Sénégal"],
+                  "correctIndex": 2,
+                  "explanation": "Le fleuve Congo (4 700 km) est le deuxième plus long d'Afrique et le plus profond fleuve du monde.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_geo_007",
+                  "question": "Quelle grande île au large de l'Afrique est considérée comme un continent biologique à part entière ?",
+                  "choices": ["Réunion", "Maurice", "Madagascar", "Zanzibar"],
+                  "correctIndex": 2,
+                  "explanation": "Madagascar est la 4e plus grande île du monde. Sa faune et flore uniques (lémuriens, baobabs) en font un cas à part.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "af_geo_008",
+                  "question": "Quel pays africain est traversé par l'équateur et possède à la fois deux saisons et une faune exceptionnelle ?",
+                  "choices": ["Tanzanie", "Kenya", "Gabon", "Cameroun"],
+                  "correctIndex": 1,
+                  "explanation": "Le Kenya est traversé par l'équateur. Il abrite notamment le Masai Mara, lieu des plus grandes migrations animales au monde.",
+                  "difficulty": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sport",
+          "facts": [
+            {
+              "statement": "L'Égypte est le pays le plus titré de la Coupe d'Afrique des Nations.",
+              "questions": [
+                {
+                  "id": "af_sport_001",
+                  "question": "Quel pays africain a remporté le plus de Coupes d'Afrique des Nations ?",
+                  "choices": ["Cameroun", "Nigeria", "Égypte", "Ghana"],
+                  "correctIndex": 2,
+                  "explanation": "L'Égypte a remporté la CAN 7 fois (1957, 1959, 1986, 1998, 2006, 2008, 2010), devant le Cameroun et le Ghana.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_sport_002",
+                  "question": "Quel pays africain a organisé la Coupe du Monde de football en 2010 ?",
+                  "choices": ["Nigeria", "Maroc", "Afrique du Sud", "Égypte"],
+                  "correctIndex": 2,
+                  "explanation": "L'Afrique du Sud a été le premier pays africain à organiser la Coupe du Monde FIFA en 2010. L'Espagne l'a remportée.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "af_sport_003",
+                  "question": "Quel athlète kényan est le premier homme à courir le marathon en moins de 2 heures ?",
+                  "choices": ["Wilson Kipsang", "Dennis Kimetto", "Eliud Kipchoge", "Geoffrey Mutai"],
+                  "correctIndex": 2,
+                  "explanation": "Eliud Kipchoge a réalisé l'exploit en 1h59'40\" lors de l'INEOS 1:59 Challenge à Vienne en 2019 (hors compétition officielle).",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_sport_004",
+                  "question": "En quelle année le Nigeria a-t-il remporté la médaille d'or olympique en football masculin ?",
+                  "choices": ["1992", "1994", "1996", "2000"],
+                  "correctIndex": 2,
+                  "explanation": "Le Nigeria a remporté l'or olympique à Atlanta 1996, devenant la première équipe africaine championne olympique de football.",
+                  "difficulty": 3
+                },
+                {
+                  "id": "af_sport_005",
+                  "question": "Quel athlète éthiopien a remporté l'or olympique au 5000m et 10000m lors des mêmes Jeux Olympiques ?",
+                  "choices": ["Haile Gebrselassie", "Kenenisa Bekele", "Miruts Yifter", "Sileshi Sihine"],
+                  "correctIndex": 1,
+                  "explanation": "Kenenisa Bekele a réalisé le doublé 5000m/10000m aux JO d'Athènes 2004, puis a répété cet exploit à Pékin 2008.",
+                  "difficulty": 3
+                },
+                {
+                  "id": "af_sport_006",
+                  "question": "Quel lutteur sénégalais, sport national du Sénégal, est surnommé 'le lion de la Téranga' ?",
+                  "choices": ["Balla Gaye 2", "Modou Lô", "Bombardier", "Gris Bordeaux"],
+                  "correctIndex": 1,
+                  "explanation": "La lutte traditionnelle sénégalaise (Laamb) est le sport national. Modou Lô est l'une de ses plus grandes stars modernes.",
+                  "difficulty": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sciences",
+          "facts": [
+            {
+              "statement": "L'Éthiopie a livré le fossile de Lucy, l'un des plus anciens ancêtres humains connus.",
+              "questions": [
+                {
+                  "id": "af_sci_001",
+                  "question": "Dans quel pays africain a été découvert le fossile de 'Lucy', ancêtre de l'Homme vieux de 3,2 millions d'années ?",
+                  "choices": ["Tanzanie", "Kenya", "Éthiopie", "Afrique du Sud"],
+                  "correctIndex": 2,
+                  "explanation": "Lucy (Australopithecus afarensis) a été découverte en 1974 en Éthiopie par Donald Johanson. C'est l'un des fossiles humains les plus célèbres.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_sci_002",
+                  "question": "Quel pays africain abrite le complexe solaire Noor, l'une des plus grandes centrales solaires du monde ?",
+                  "choices": ["Égypte", "Maroc", "Afrique du Sud", "Tunisie"],
+                  "correctIndex": 1,
+                  "explanation": "Le complexe solaire Noor à Ouarzazate (Maroc) est l'un des plus grands au monde et symbolise la transition énergétique africaine.",
+                  "difficulty": 3
+                },
+                {
+                  "id": "af_sci_003",
+                  "question": "Quel chirurgien sud-africain a réalisé la première transplantation cardiaque de l'histoire en 1967 ?",
+                  "choices": ["Christian Barnard", "Philip Blaiberg", "Louis Washkansky", "Marius Barnard"],
+                  "correctIndex": 0,
+                  "explanation": "Christiaan Barnard a réalisé la première transplantation cardiaque au Cap le 3 décembre 1967. Le patient a vécu 18 jours.",
+                  "difficulty": 3
+                },
+                {
+                  "id": "af_sci_004",
+                  "question": "Quelle maladie tropicale, transmise par le moustique anophèle, est la plus meurtrière en Afrique subsaharienne ?",
+                  "choices": ["Dengue", "Fièvre jaune", "Paludisme", "Maladie du sommeil"],
+                  "correctIndex": 2,
+                  "explanation": "Le paludisme (malaria) tue environ 600 000 personnes par an en Afrique, dont une majorité d'enfants de moins de 5 ans.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "af_sci_005",
+                  "question": "Quel pays africain est le premier producteur mondial de diamants bruts en valeur ?",
+                  "choices": ["Afrique du Sud", "Botswana", "Angola", "Namibie"],
+                  "correctIndex": 1,
+                  "explanation": "Le Botswana est le premier producteur de diamants de qualité gemme au monde grâce à ses mines de Jwaneng et Orapa.",
+                  "difficulty": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Culture",
+          "facts": [
+            {
+              "statement": "La Kora est l'instrument emblématique de l'Afrique de l'Ouest.",
+              "questions": [
+                {
+                  "id": "af_cult_001",
+                  "question": "Quel instrument de musique à 21 cordes est emblématique des griots d'Afrique de l'Ouest ?",
+                  "choices": ["Balafon", "Kora", "Djembé", "Ngoni"],
+                  "correctIndex": 1,
+                  "explanation": "La Kora, instrument traditionnel mandingue, est jouée par les griots (gardiens de la tradition orale) en Afrique de l'Ouest.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_cult_002",
+                  "question": "Quel chanteur sénégalais est surnommé la 'voix de l'Afrique' et a collaboré avec Peter Gabriel ?",
+                  "choices": ["Salif Keita", "Youssou N'Dour", "Alpha Blondy", "Ismaël Lô"],
+                  "correctIndex": 1,
+                  "explanation": "Youssou N'Dour est l'artiste africain le plus reconnu mondialement. Sa chanson '7 Seconds' avec Neneh Cherry est un tube mondial.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_cult_003",
+                  "question": "Que signifie approximativement le concept philosophique africain 'Ubuntu' ?",
+                  "choices": ["Je suis parce que nous sommes", "La force de l'unité africaine", "Respect des ancêtres avant tout", "La paix est la première richesse"],
+                  "correctIndex": 0,
+                  "explanation": "Ubuntu signifie 'je suis parce que nous sommes' en zoulou/xhosa. Nelson Mandela a popularisé ce concept de solidarité collective.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_cult_004",
+                  "question": "Quelle ville africaine est surnommée la 'Ville des mille minarets' ?",
+                  "choices": ["Casablanca", "Tunis", "Marrakech", "Le Caire"],
+                  "correctIndex": 3,
+                  "explanation": "Le Caire est surnommée la 'ville des mille minarets' en raison de ses centaines de mosquées historiques.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "af_cult_005",
+                  "question": "Dans quel pays africain fictif se déroule le film 'Black Panther' (2018) ?",
+                  "choices": ["Wakanda", "Zamunda", "Kundiland", "Azania"],
+                  "correctIndex": 0,
+                  "explanation": "Le Wakanda est un royaume africain fictif ultratechnologique du film Black Panther, symbole de la fierté culturelle africaine.",
+                  "difficulty": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monde_general",
+      "region": "monde",
+      "domains": [
+        {
+          "name": "Géographie",
+          "facts": [
+            {
+              "statement": "Le Nil est considéré comme le plus long fleuve du monde.",
+              "questions": [
+                {
+                  "id": "monde_geo_001",
+                  "question": "Quel est le plus long fleuve du monde ?",
+                  "choices": ["Amazone", "Yangtsé", "Nil", "Mississippi"],
+                  "correctIndex": 2,
+                  "explanation": "Le Nil mesure environ 6 650 km, légèrement devant l'Amazone.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_geo_002",
+                  "question": "Quelle est la plus haute montagne du monde ?",
+                  "choices": ["K2", "Mont Blanc", "Kilimandjaro", "Everest"],
+                  "correctIndex": 3,
+                  "explanation": "L'Everest culmine à 8 849 m dans la chaîne himalayenne.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_geo_003",
+                  "question": "Quelle est la capitale du Brésil ?",
+                  "choices": ["Rio de Janeiro", "São Paulo", "Brasília", "Salvador"],
+                  "correctIndex": 2,
+                  "explanation": "Brasília est la capitale fédérale du Brésil depuis 1960.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_geo_004",
+                  "question": "Combien de pays composent l'Union européenne en 2024 ?",
+                  "choices": ["25", "27", "28", "30"],
+                  "correctIndex": 1,
+                  "explanation": "L'UE compte 27 membres depuis le départ du Royaume-Uni en 2020.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_geo_005",
+                  "question": "Quel océan borde la côte ouest de l'Afrique ?",
+                  "choices": ["Indien", "Arctique", "Atlantique", "Pacifique"],
+                  "correctIndex": 2,
+                  "explanation": "L'océan Atlantique longe toute la façade ouest du continent africain.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_geo_006",
+                  "question": "Dans quel détroit stratégique transitent 20% des exportations mondiales de pétrole ?",
+                  "choices": ["Arabie Saoudite", "Irak", "Oman et Iran", "Koweït"],
+                  "correctIndex": 2,
+                  "explanation": "Le détroit d'Ormuz est partagé entre Oman et l'Iran.",
+                  "difficulty": 3
+                },
+                {
+                  "id": "monde_geo_007",
+                  "question": "Quel est le pays le plus peuplé du monde en 2024 ?",
+                  "choices": ["Chine", "Inde", "États-Unis", "Indonésie"],
+                  "correctIndex": 1,
+                  "explanation": "L'Inde a dépassé la Chine en 2023 pour devenir le pays le plus peuplé.",
+                  "difficulty": 3
+                },
+                {
+                  "id": "monde_geo_008",
+                  "question": "Quel est le plus petit pays du monde ?",
+                  "choices": ["Monaco", "Saint-Marin", "Liechtenstein", "Vatican"],
+                  "correctIndex": 3,
+                  "explanation": "Le Vatican, avec seulement 0,44 km², est le plus petit État souverain du monde.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_geo_009",
+                  "question": "Quelle est la capitale de l'Australie ?",
+                  "choices": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
+                  "correctIndex": 2,
+                  "explanation": "Canberra est la capitale australienne depuis 1913. Elle a été choisie comme compromis entre Sydney et Melbourne.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_geo_010",
+                  "question": "Quel est le plus grand océan du monde ?",
+                  "choices": ["Atlantique", "Arctique", "Indien", "Pacifique"],
+                  "correctIndex": 3,
+                  "explanation": "L'océan Pacifique couvre environ 165 millions de km², soit plus que toutes les terres émergées réunies.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_geo_011",
+                  "question": "Dans quel pays se trouve le Machu Picchu ?",
+                  "choices": ["Bolivie", "Chili", "Pérou", "Équateur"],
+                  "correctIndex": 2,
+                  "explanation": "Le Machu Picchu, cité inca du XVe siècle, est situé dans les Andes péruviennes à 2 430 m d'altitude.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_geo_012",
+                  "question": "Quel est le plus grand pays du monde en superficie ?",
+                  "choices": ["Canada", "Chine", "États-Unis", "Russie"],
+                  "correctIndex": 3,
+                  "explanation": "La Russie couvre 17,1 millions de km², soit environ 11% des terres émergées de la planète.",
+                  "difficulty": 1
+                }
+              ]
+            },
+            {
+              "statement": "Le Brésil est le plus grand pays d'Amérique du Sud.",
+              "questions": [
+                {
+                  "id": "monde_geo_013",
+                  "question": "Quel est le plus long fleuve d'Amérique du Sud ?",
+                  "choices": ["Orénoque", "Paraná", "Amazone", "São Francisco"],
+                  "correctIndex": 2,
+                  "explanation": "L'Amazone (6 400 km) est le deuxième plus long fleuve du monde et celui qui a le plus grand débit.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_geo_014",
+                  "question": "Quelle est la capitale du Canada ?",
+                  "choices": ["Toronto", "Montréal", "Vancouver", "Ottawa"],
+                  "correctIndex": 3,
+                  "explanation": "Ottawa est la capitale du Canada depuis 1857. Toronto est la plus grande ville mais n'est pas la capitale.",
+                  "difficulty": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Histoire",
+          "facts": [
+            {
+              "statement": "La Révolution française de 1789 a transformé le monde politique.",
+              "questions": [
+                {
+                  "id": "monde_hist_001",
+                  "question": "En quelle année a eu lieu la Révolution française ?",
+                  "choices": ["1776", "1789", "1792", "1804"],
+                  "correctIndex": 1,
+                  "explanation": "La Révolution française a débuté en 1789 avec la prise de la Bastille le 14 juillet. Elle a transformé la France et influencé le monde entier.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_hist_002",
+                  "question": "Qui a mené la première expédition européenne à atteindre l'Amérique en 1492 ?",
+                  "choices": ["Amerigo Vespucci", "Vasco de Gama", "Christophe Colomb", "Fernand de Magellan"],
+                  "correctIndex": 2,
+                  "explanation": "Christophe Colomb, sous pavillon espagnol, a atteint les Caraïbes en 1492, ouvrant l'ère des grandes explorations européennes.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_hist_003",
+                  "question": "En quelle année le mur de Berlin est-il tombé, symbolisant la fin de la Guerre froide ?",
+                  "choices": ["1987", "1988", "1989", "1990"],
+                  "correctIndex": 2,
+                  "explanation": "Le mur de Berlin est tombé le 9 novembre 1989, menant à la réunification de l'Allemagne en 1990.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_hist_004",
+                  "question": "En quelle année a commencé la Seconde Guerre mondiale ?",
+                  "choices": ["1935", "1937", "1939", "1941"],
+                  "correctIndex": 2,
+                  "explanation": "La Seconde Guerre mondiale a débuté le 1er septembre 1939 avec l'invasion de la Pologne par l'Allemagne nazie.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_hist_005",
+                  "question": "Quel pays a utilisé des bombes atomiques pendant la Seconde Guerre mondiale ?",
+                  "choices": ["Russie", "Allemagne", "États-Unis", "Royaume-Uni"],
+                  "correctIndex": 2,
+                  "explanation": "Les États-Unis ont largué des bombes atomiques sur Hiroshima (6 août 1945) et Nagasaki (9 août 1945), causant la capitulation du Japon.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_hist_006",
+                  "question": "En quelle année a eu lieu la révolution bolchévique qui a créé l'URSS ?",
+                  "choices": ["1905", "1914", "1917", "1921"],
+                  "correctIndex": 2,
+                  "explanation": "La révolution d'Octobre 1917, menée par Lénine et les bolchéviks, a renversé le gouvernement provisoire et instauré le pouvoir soviétique.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_hist_007",
+                  "question": "Quel pays a envoyé le premier être humain dans l'espace en 1961 ?",
+                  "choices": ["États-Unis", "Chine", "France", "URSS"],
+                  "correctIndex": 3,
+                  "explanation": "Youri Gagarine, cosmonaute soviétique, a été le premier homme dans l'espace le 12 avril 1961 à bord de Vostok 1.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_hist_008",
+                  "question": "Qui était Mahatma Gandhi ?",
+                  "choices": ["Président de l'Inde indépendante", "Leader de l'indépendance indienne par la non-violence", "Fondateur du Congrès national indien", "Ministre de la défense indienne"],
+                  "correctIndex": 1,
+                  "explanation": "Gandhi a mené l'Inde vers l'indépendance (1947) en utilisant la non-violence (ahimsa) et la résistance civile.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_hist_009",
+                  "question": "Quel événement a déclenché la Première Guerre mondiale en 1914 ?",
+                  "choices": ["L'invasion de la Belgique", "L'assassinat de l'archiduc François-Ferdinand", "La déclaration de guerre de l'Allemagne", "La mobilisation russe"],
+                  "correctIndex": 1,
+                  "explanation": "L'assassinat de l'archiduc François-Ferdinand d'Autriche à Sarajevo le 28 juin 1914 a déclenché une série d'alliances aboutissant à la guerre.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_hist_010",
+                  "question": "Quelle civilisation antique a construit les pyramides de Gizeh ?",
+                  "choices": ["Romains", "Grecs", "Mésopotamiens", "Égyptiens de l'Antiquité"],
+                  "correctIndex": 3,
+                  "explanation": "Les pyramides de Gizeh ont été construites par les anciens Égyptiens vers 2500 av. J.-C. La Grande Pyramide est la seule des 7 merveilles encore debout.",
+                  "difficulty": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sport",
+          "facts": [
+            {
+              "statement": "Le Brésil est le pays le plus titré en Coupe du Monde de football avec 5 trophées.",
+              "questions": [
+                {
+                  "id": "monde_sport_001",
+                  "question": "Quel pays a remporté le plus de Coupes du Monde de football ?",
+                  "choices": ["Allemagne", "Italie", "Argentine", "Brésil"],
+                  "correctIndex": 3,
+                  "explanation": "Le Brésil a remporté la Coupe du Monde 5 fois (1958, 1962, 1970, 1994, 2002). L'Allemagne et l'Italie en ont 4 chacun.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_sport_002",
+                  "question": "Combien de joueurs composent une équipe de basketball sur le terrain ?",
+                  "choices": ["4", "5", "6", "7"],
+                  "correctIndex": 1,
+                  "explanation": "Le basketball se joue à 5 contre 5. Chaque équipe dispose de remplaçants supplémentaires sur le banc.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_sport_003",
+                  "question": "Où se sont déroulés les Jeux Olympiques d'été de 2024 ?",
+                  "choices": ["Los Angeles", "Tokyo", "Paris", "Brisbane"],
+                  "correctIndex": 2,
+                  "explanation": "Paris a accueilli les Jeux Olympiques d'été du 26 juillet au 11 août 2024, 100 ans après les JO de Paris 1924.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_sport_004",
+                  "question": "Quel joueur de tennis détient le record du plus grand nombre de titres du Grand Chelem ?",
+                  "choices": ["Roger Federer", "Rafael Nadal", "Pete Sampras", "Novak Djokovic"],
+                  "correctIndex": 3,
+                  "explanation": "Novak Djokovic détient 24 titres du Grand Chelem, devant Rafael Nadal (22) et Roger Federer (20).",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_sport_005",
+                  "question": "Quel athlète jamaïcain détient le record du monde du 100m masculin ?",
+                  "choices": ["Carl Lewis", "Yohan Blake", "Asafa Powell", "Usain Bolt"],
+                  "correctIndex": 3,
+                  "explanation": "Usain Bolt a couru le 100m en 9,58 secondes aux Mondiaux de Berlin 2009. Ce record tient depuis plus de 15 ans.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_sport_006",
+                  "question": "En quelle année ont eu lieu les premiers Jeux Olympiques modernes ?",
+                  "choices": ["1888", "1892", "1896", "1900"],
+                  "correctIndex": 2,
+                  "explanation": "Les premiers JO modernes ont eu lieu à Athènes en 1896, à l'initiative de Pierre de Coubertin. 14 nations y participaient.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_sport_007",
+                  "question": "Quel pays a organisé la Coupe du Monde de football en 2022 ?",
+                  "choices": ["Arabie Saoudite", "Émirats Arabes Unis", "Qatar", "Bahreïn"],
+                  "correctIndex": 2,
+                  "explanation": "Le Qatar a organisé la Coupe du Monde 2022, première édition au Moyen-Orient. L'Argentine a remporté le titre.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_sport_008",
+                  "question": "Dans quel sport utilise-t-on un 'volant' (shuttlecock) ?",
+                  "choices": ["Tennis", "Squash", "Badminton", "Padel"],
+                  "correctIndex": 2,
+                  "explanation": "Le badminton se joue avec un volant (15-17 plumes fixées à une base en liège) au lieu d'une balle.",
+                  "difficulty": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sciences",
+          "facts": [
+            {
+              "statement": "Jupiter est la plus grande planète du système solaire.",
+              "questions": [
+                {
+                  "id": "monde_sci_001",
+                  "question": "Quelle est la planète la plus grande du système solaire ?",
+                  "choices": ["Saturne", "Uranus", "Neptune", "Jupiter"],
+                  "correctIndex": 3,
+                  "explanation": "Jupiter est si grande qu'on pourrait y faire tenir plus de 1 300 Terres. Sa Grande Tache Rouge est une tempête vieille de 350 ans.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_sci_002",
+                  "question": "Quelle est la formule chimique de l'eau ?",
+                  "choices": ["HO", "H2O", "H2O2", "OH2"],
+                  "correctIndex": 1,
+                  "explanation": "L'eau (H2O) est composée de 2 atomes d'hydrogène et 1 atome d'oxygène.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_sci_003",
+                  "question": "Qui a découvert la pénicilline en 1928 ?",
+                  "choices": ["Louis Pasteur", "Marie Curie", "Alexander Fleming", "Joseph Lister"],
+                  "correctIndex": 2,
+                  "explanation": "Alexander Fleming a découvert par hasard que la moisissure Penicillium détruisait des bactéries dans ses boîtes de Petri.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_sci_004",
+                  "question": "Quelle est la vitesse de la lumière dans le vide ?",
+                  "choices": ["30 000 km/s", "150 000 km/s", "300 000 km/s", "600 000 km/s"],
+                  "correctIndex": 2,
+                  "explanation": "La lumière se déplace à environ 299 792 km/s dans le vide. Elle met 8 minutes pour parcourir la distance Soleil-Terre.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_sci_005",
+                  "question": "Quel gaz représente environ 78% de l'atmosphère terrestre ?",
+                  "choices": ["Oxygène", "Dioxyde de carbone", "Azote", "Argon"],
+                  "correctIndex": 2,
+                  "explanation": "L'azote (N2) compose 78% de l'atmosphère. L'oxygène en représente 21% et le reste est composé d'autres gaz dont le CO2.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_sci_006",
+                  "question": "En quelle année l'Homme a-t-il marché sur la Lune pour la première fois ?",
+                  "choices": ["1965", "1967", "1969", "1971"],
+                  "correctIndex": 2,
+                  "explanation": "Neil Armstrong et Buzz Aldrin ont posé le pied sur la Lune le 21 juillet 1969 lors de la mission Apollo 11.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_sci_007",
+                  "question": "Combien de chromosomes possède l'être humain ?",
+                  "choices": ["23", "44", "46", "48"],
+                  "correctIndex": 2,
+                  "explanation": "L'être humain possède 46 chromosomes organisés en 23 paires. Les chromosomes sexuels (XX ou XY) forment la 23e paire.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_sci_008",
+                  "question": "Qui a développé la théorie de la relativité générale ?",
+                  "choices": ["Isaac Newton", "Albert Einstein", "Niels Bohr", "Max Planck"],
+                  "correctIndex": 1,
+                  "explanation": "Albert Einstein a publié la théorie de la relativité générale en 1915, révolutionnant notre compréhension de l'espace, du temps et de la gravité.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_sci_009",
+                  "question": "Quel est l'élément chimique le plus abondant dans l'univers ?",
+                  "choices": ["Hélium", "Oxygène", "Carbone", "Hydrogène"],
+                  "correctIndex": 3,
+                  "explanation": "L'hydrogène constitue environ 75% de la masse de l'univers. Il est le carburant des étoiles via la fusion nucléaire.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_sci_010",
+                  "question": "Quelle planète est surnommée la 'planète rouge' en raison de son sol riche en oxyde de fer ?",
+                  "choices": ["Mercure", "Vénus", "Mars", "Jupiter"],
+                  "correctIndex": 2,
+                  "explanation": "Mars doit sa couleur rougeâtre à l'oxyde de fer (rouille) qui recouvre sa surface. Elle fait l'objet de nombreuses missions d'exploration.",
+                  "difficulty": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Culture",
+          "facts": [
+            {
+              "statement": "La Joconde de Léonard de Vinci est le tableau le plus célèbre du monde.",
+              "questions": [
+                {
+                  "id": "monde_cult_001",
+                  "question": "Qui a peint la Joconde (Mona Lisa) ?",
+                  "choices": ["Michel-Ange", "Raphaël", "Léonard de Vinci", "Botticelli"],
+                  "correctIndex": 2,
+                  "explanation": "Léonard de Vinci a peint la Joconde entre 1503 et 1519. Elle est exposée au musée du Louvre à Paris.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_cult_002",
+                  "question": "Dans quel pays est né le tango ?",
+                  "choices": ["Brésil", "Espagne", "Uruguay", "Argentine"],
+                  "correctIndex": 3,
+                  "explanation": "Le tango est né à Buenos Aires à la fin du XIXe siècle, dans les quartiers populaires de la capitale argentine.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_cult_003",
+                  "question": "Dans quel pays le sumo est-il un sport national et rituel millénaire ?",
+                  "choices": ["Chine", "Corée du Sud", "Mongolie", "Japon"],
+                  "correctIndex": 3,
+                  "explanation": "Le sumo est une forme de lutte japonaise liée au shinto. Les combats se déroulent dans un cercle appelé 'dohyo'.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_cult_004",
+                  "question": "Quel musicien est surnommé 'Le Roi du Rock and Roll' ?",
+                  "choices": ["Chuck Berry", "Little Richard", "Elvis Presley", "Jerry Lee Lewis"],
+                  "correctIndex": 2,
+                  "explanation": "Elvis Presley (1935-1977) est surnommé 'The King'. Il a vendu plus d'un milliard d'albums dans le monde.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_cult_005",
+                  "question": "Qui a écrit 'Don Quichotte', considéré comme le premier roman moderne ?",
+                  "choices": ["Shakespeare", "Miguel de Cervantes", "Dante Alighieri", "Voltaire"],
+                  "correctIndex": 1,
+                  "explanation": "Miguel de Cervantes a écrit Don Quichotte en 1605 (1ère partie) et 1615 (2ème partie). C'est l'un des livres les plus traduits au monde.",
+                  "difficulty": 2
+                },
+                {
+                  "id": "monde_cult_006",
+                  "question": "Quel réalisateur américain a créé la saga Star Wars ?",
+                  "choices": ["Steven Spielberg", "James Cameron", "George Lucas", "Francis Ford Coppola"],
+                  "correctIndex": 2,
+                  "explanation": "George Lucas a créé Star Wars en 1977. La saga est l'une des franchises culturelles les plus lucratives de l'histoire.",
+                  "difficulty": 1
+                },
+                {
+                  "id": "monde_cult_007",
+                  "question": "Quel mouvement artistique du XXe siècle est associé à Salvador Dalí et ses montres molles ?",
+                  "choices": ["Impressionnisme", "Cubisme", "Surréalisme", "Expressionnisme"],
+                  "correctIndex": 2,
+                  "explanation": "Salvador Dalí était le chef de file du surréalisme. Son tableau 'La Persistance de la mémoire' (1931) avec les montres molles est iconique.",
+                  "difficulty": 2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
